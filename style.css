@@ -1,0 +1,1604 @@
+
+/* byilham */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Ubah font bawaan ke Open Sans untuk seluruh teks */
+    font-family: 'Open Sans', sans-serif; 
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    /* Tambahkan ukuran font dasar di sini agar tidak terlalu kecil */
+    font-size: 16px; /* Bisa dinaikkan ke 17px atau 18px jika masih kurang besar */
+    line-height: 1.6; /* Memberi jarak antar baris agar teks lebih bernapas */
+}
+
+/* Header & Menu (Warna Coklat Profesional) */
+header {
+    background-color: #4A3B32; /* Coklat elegan/profesional */
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Mengatur Ukuran Logo Gambar */
+.logo img {
+    height: 100px; /* Atur tinggi logo (bisa diganti misal 40px atau 60px sesuai bentuk logo Anda) */
+    width: auto;  /* Lebar akan menyesuaikan proporsi gambar secara otomatis agar tidak gepeng */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Efek sedikit membesar saat logo disorot kursor */
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+
+.hero {
+    height: 70vh; 
+   
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/bgutama.jpg');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h2 {
+    font-size: 42px;
+    color: #ffffff; 
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #e0e0e0; 
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Bagian Konten (Portfolio dll) */
+.content-section {
+    padding: 80px 50px;
+    background-color: #ffffff;
+}
+
+.bg-light {
+    background-color: #fafafa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h3 {
+    font-size: 32px;
+    color: #4A3B32;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+/* Grid Galeri (Untuk Gambar) */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Animasi hover pada card portofolio */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Agar gambar tidak gepeng */
+    background-color: #ddd; /* Warna sementara jika gambar belum ada */
+}
+
+.card h4 {
+    padding: 20px;
+    color: #4A3B32;
+    font-size: 18px;
+}
+
+/* Footer (Warna Coklat Profesional) */
+footer {
+    background-color: #4A3B32;
+    color: #e0e0e0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-info h4, .footer-social h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-info p {
+    line-height: 1.8;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-icon {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-bottom {
+    background-color: #362a23; /* Coklat lebih gelap */
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* Tombol WhatsApp Mengambang */
+.wa-floating {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25D366; /* Warna hijau khas WA */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- ANIMASI & EFEK INTERAKTIF --- */
+
+
+/* Efek Hover umum (Klik/Sentuh) */
+.hover-anim {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.hover-anim:hover {
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+.hover-anim:active {
+    transform: scale(0.95); /* Efek memantul saat diklik */
+}
+
+/* Animasi Scroll (Fade In dari bawah) */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================= */
+/* KODE KHUSUS HALAMAN ABOUT & CONTACT FORM  */
+/* ========================================= */
+
+.contact-section {
+    background-color: #e9ecef;
+    padding: 80px 50px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex; /* INI YANG MEMBUAT TAMPILAN MENJADI KIRI-KANAN */
+    gap: 60px; 
+    align-items: flex-start;
+}
+
+/* Kolom Kiri: Teks & Maps */
+.contact-info {
+    flex: 1;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 18px;
+    border: 1px solid #d4a373;
+    color: #4A3B32;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.contact-info h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    color: #111;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Ikon Sosial Media Bulat */
+.social-follow h4 {
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.social-icons-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.icon-circle {
+    width: 45px;
+    height: 45px;
+    background-color: #d4a373;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.icon-circle:hover {
+    background-color: #4A3B32;
+}
+
+/* Peta Lokasi (Maps) */
+.map-container {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Kolom Kanan: Form Konsultasi */
+.contact-form-card {
+    flex: 1;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.contact-form-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #d4a373;
+}
+
+.btn-kirim {
+    width: 100%;
+    background-color: #d4a373;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    
+    /* Tambahkan 3 baris ini agar link <a> tampil sempurna sebagai tombol */
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-kirim:hover {
+    background-color: #c4905e;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+    }
+    .contact-section {
+        padding: 50px 20px;
+    }
+    .contact-form-card {
+        width: 100%;
+    }
+}
+
+/* Peta Lokasi Full Width (Memenuhi Layar Kiri ke Kanan) */
+.full-width-map {
+    width: 100%;
+    line-height: 0; /* Menghilangkan jarak kosong aneh di bawah peta */
+    display: block;
+}
+
+.full-width-map iframe {
+    width: 100%; /* Memaksa peta memenuhi layar */
+    height: 450px; /* Ketinggian peta, bisa disesuaikan */
+    display: block;
+}
+
+/* ========================================= */
+/* KODE KHUSUS HALAMAN ARSITEKTUR & SLIDER   */
+/* ========================================= */
+
+/* Tombol Kembali */
+.nav-back {
+    background-color: #f9f9f9;
+    padding: 10px 50px;
+    border-bottom: 1px solid #ddd;
+}
+.btn-back {
+    text-decoration: none;
+    color: #4A3B32;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Background Video Full Width */
+.video-hero {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Ketinggian area video */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-hero video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover; /* Memastikan video tidak gepeng */
+}
+
+.video-overlay {
+    z-index: 1;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6); /* Layar hitam transparan agar teks jelas */
+    padding: 100% 100%;
+    border-radius: 10px;
+    color: white;
+}
+
+.video-overlay h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Portfolio Interaktif (Zoom & Geser) - FULL WIDTH */
+.portfolio-section {
+    padding: 60px 0; /* Padding kiri-kanan diubah jadi 0 agar menempel ke ujung layar */
+    background-color: #fff;
+    width: 100%;
+}
+
+
+.portfolio-section .container-full {
+    max-width: 100%; 
+    margin: 0;
+}
+
+.accordion-slider {
+    display: flex; 
+    gap: 15px; /* Memberi jarak antar kartu */
+    width: 100%;
+    overflow: visible; /* Pastikan elemen yang mengembang terlihat jelas */
+    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Transisi yang mulus */
+    padding: 20px 0;
+    /* Menyembunyikan scrollbar bawah */
+    -ms-overflow-style: none;
+    scrollbar-width: none; 
+}
+
+
+/* 3. Atur kartu portofolio saat kursor mendekat (:hover) */
+.accordion-card:hover {
+    flex: 12; /* Kartu yang disorot akan membesar (mengambil ruang 12 kali lebih banyak) */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Bayangan yang lebih kuat saat disorot */
+}
+
+/* 4. Atur gambar di dalam kartu portofolio agar selalu proporsional */
+.accordion-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Agar gambar memenuhi kotak tanpa merusak proporsi */
+    transition: transform 0.5s ease; /* Transisi untuk efek zoom */
+}
+
+/* Efek zoom kecil pada gambar saat kartu disorot */
+.accordion-card:hover img {
+    transform: scale(1.05); /* Sedikit zoom pada gambar */
+}
+
+/* Label teks di bawah gambar agar terlihat rapi */
+.card-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8)); /* Gradasi gelap agar teks jelas */
+    color: white;
+    padding: 30px 20px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    opacity: 0; /* Awalnya disembunyikan */
+    transition: opacity 0.3s ease;
+}
+
+/* Menampilkan label teks hanya saat kartu disorot */
+.accordion-card:hover .card-title {
+    opacity: 1;
+}
+
+/* ========================================= */
+/* KODE KHUSUS POPUP GALLERY ARSITEKTUR      */
+/* ========================================= */
+
+
+
+.modal-title {
+    font-family: 'Montserrat', sans-serif;
+    color: #4A3B32;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 28px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+/* Mengatur foto di dalam popup menjadi kotak-kotak rapi */
+
+.modal-grid img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.modal-grid img:hover {
+    transform: scale(1.03); /* Sedikit membesar saat disorot */
+}
+
+
+/* ========================================= */
+/* KODE POPUP STANDAR PORTOFOLIO BEHANCE     */
+/* ========================================= */
+
+/* 1. LAYAR HITAM (DIKUNCI MATI) */
+.modal-box {
+    display: none; /* Akan diubah jadi 'flex' oleh JavaScript */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    
+    /* Mengunci layar hitam agar tidak bisa di-scroll */
+    overflow: hidden; 
+    
+    /* Memposisikan kotak putih pas di tengah */
+    align-items: center; 
+    justify-content: center;
+    padding: 20px; 
+}
+
+/* 2. KOTAK PUTIH (SCROLL INTERNAL) */
+.pinterest-modal-content {
+    background-color: #ffffff;
+    border-radius: 20px;
+    max-width: 1100px;
+    width: 100%;
+    
+    /* KUNCI ANTI POTONG: Tinggi dibatasi 90% dari layar, lalu di-scroll ke dalam */
+    max-height: 90vh; 
+    overflow-y: auto; 
+    
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+/* 3. MEMPERCANTIK SCROLLBAR (Warna Coklat Cancar) */
+.pinterest-modal-content::-webkit-scrollbar {
+    width: 8px; /* Lebar scrollbar */
+}
+.pinterest-modal-content::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Warna jalur scroll */
+    border-radius: 0 20px 20px 0;
+}
+.pinterest-modal-content::-webkit-scrollbar-thumb {
+    background: #4A3B32; /* Warna coklat elegan khas Cancar */
+    border-radius: 10px;
+}
+.pinterest-modal-content::-webkit-scrollbar-thumb:hover {
+    background: #d4a373; /* Warna saat disorot */
+}
+
+/* ========================================= */
+/* MERAPIKAN GRID GAMBAR BAWAH               */
+/* ========================================= */
+
+.pin-modal-bottom {
+    padding: 40px;
+    border-top: 1px solid #eee;
+}
+
+.pin-related-grid {
+    display: grid;
+    /* Membuat ukuran kotak dinamis namun rapi minimal 200px */
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+    
+    /* Memberikan ruang kosong di bawah agar gambar terbawah tidak menempel/terpotong border */
+    padding-bottom: 20px; 
+}
+
+.pin-related-grid img {
+    width: 100%;
+    height: 220px; /* Tinggi seragam agar tidak berantakan */
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.pin-related-grid img:hover {
+    transform: scale(1.05);
+}
+/* Tombol X (Tutup) Diperjelas */
+.close-btn {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    color: white;
+    background-color: rgba(0,0,0,0.5); 
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10000;
+    transition: background-color 0.3s;
+}
+
+.close-btn:hover { background-color: #d4a373; }
+
+.pin-modal-top {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pin-modal-left {
+    flex: 1 1 50%;
+    min-width: 300px;
+    background-color: #f5f0ec; /* Latar krem jika gambar tidak full, biar tidak kopong */
+    display: flex;
+}
+
+.pin-modal-left img {
+    width: 100%;
+    min-height: 100%; /* Memaksa gambar mengikuti tinggi teks di kanannya */
+    object-fit: cover;
+    border-top-left-radius: 32px;
+}
+
+.pin-modal-right {
+    flex: 1 1 50%;
+    min-width: 300px;
+    padding: 50px 40px; /* Jarak teks diperlebar biar lega */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pin-modal-right h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    color: #111;
+    margin-bottom: 30px;
+}
+
+/* -- Detail Info Proyek -- */
+.pin-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.detail-label {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: bold;
+    color: #777;
+    font-size: 14px;
+}
+
+.detail-value {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    color: #333;
+    font-size: 15px;
+    text-align: right;
+}
+
+.pin-desc {
+    font-family: 'Open Sans', sans-serif;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    font-size: 15px;
+}
+
+/* Tombol Konsultasi (Diubah ke Coklat Cancar) */
+.btn-pin-action {
+    background-color: #4A3B32; 
+    color: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(74, 59, 50, 0.2);
+}
+
+.btn-pin-action:hover {
+    background-color: #d4a373;
+    transform: translateY(-3px);
+}
+
+/* -- Bagian Bawah (Gambar Sejenis) -- */
+.pin-modal-bottom {
+    padding: 40px;
+    border-top: 1px solid #eee;
+}
+
+.pin-modal-bottom h3 {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: #333;
+}
+
+
+
+.pin-related-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+    .pin-modal-left img { border-top-right-radius: 32px; border-bottom-left-radius: 0; }
+    .pin-modal-right { padding: 30px 20px; }
+}
+/* ========================================= */
+/* KODE KHUSUS HALAMAN KONTRAKTOR GRID 4 SUSUN */
+/* ========================================= */
+
+
+.scroll-wrapper {
+    width: 100%;
+    max-width: 100vw !important; /* KUNCI 1: Memaksa pembungkus tidak lebih lebar dari layar HP/Laptop */
+    overflow-x: auto !important; /* KUNCI 2: Memaksa munculnya scrollbar horizontal */
+    overflow-y: hidden;
+    padding-bottom: 25px; /* Memberi ruang untuk scrollbar */
+    margin-bottom: 30px;
+    -webkit-overflow-scrolling: touch; /* Membuat scroll di HP terasa sangat mulus */
+}
+
+.grid-stack {
+    display: grid !important;
+    grid-template-rows: repeat(2, 1fr) !important; 
+    grid-auto-flow: column !important; 
+    grid-auto-columns: 250px !important; /* Lebar setiap kotak foto */
+    gap: 15px !important; 
+    width: max-content !important; /* Membiarkan deretan foto memanjang ke kanan */
+    padding: 0 15px; /* Memberi sedikit jarak bernapas di ujung kiri dan kanan */
+}
+
+/* Memastikan rasio foto seragam */
+.grid-stack .grid-item img {
+    width: 100% !important;
+    height: 200px !important; 
+    object-fit: cover !important;
+    border-radius: 8px !important;
+}
+
+/* Mempercantik Scrollbar */
+.scroll-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+.scroll-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+    border-radius: 10px;
+}
+.scroll-wrapper::-webkit-scrollbar-thumb {
+    background: #a67c52; 
+    border-radius: 10px;
+}
+
+.grid-item {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), z-index 0.4s;
+    z-index: 1;
+}
+
+/* EFEK ZOOM 20% & MENGGESER SEKITAR */
+.grid-item:hover {
+    transform: scale(1.2); /* Zoom 20% lebih besar */
+    z-index: 10; /* Agar gambar yang ngezoom berada di paling atas */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(74, 59, 50, 0.8);
+    color: white;
+    font-size: 12px;
+    padding: 8px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.grid-item:hover .overlay-text {
+    opacity: 1;
+}
+
+/* ========================================= */
+/* KODE KHUSUS HALAMAN INTERIOR (RESPONSIF)  */
+/* ========================================= */
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    z-index: 100;
+}
+.close-modal-btn:hover { color: red; }
+
+.interior-showcase {
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+/* Grid Responsif Auto (Menyesuaikan Layar HP & PC) */
+.grid-giant {
+    display: grid;
+    /* Fitur Ajaib: Otomatis membagi kolom. Lebar minimal 300px, maksimal menyesuaikan sisa layar */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.giant-item {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Otomatis selalu berbentuk kotak sempurna (persegi) */
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    /* Transisi mulus untuk efek zoom */
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), z-index 0.4s;
+    z-index: 1;
+}
+
+/* EFEK ZOOM 20% (1.2) KETIKA DISENTUH KURSOR */
+.giant-item:hover {
+    transform: scale(1.2);
+    z-index: 10;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.giant-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+/* Label Judul Proyek agar proporsional */
+.label-giant {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #4A3B32;
+    padding: 12px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all 0.4s ease;
+}
+
+.giant-item:hover .label-giant {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ========================================= */
+/* KODE KHUSUS HALAMAN GALLERY VIDEO         */
+/* ========================================= */
+
+.video-gallery-section {
+    padding: 50px 20px 80px;
+    background-color: #f0f0f0; /* Latar belakang abu-abu terang seperti screenshot */
+}
+
+.gallery-title {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 30px;
+    text-align: left;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Grid 3 Kolom Responsif */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Kartu Video */
+.video-card {
+    background-color: #fff;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.video-thumbnail {
+    position: relative;
+    height: 250px;
+    background-color: #e0e0e0; /* Warna dasar jika gambar belum diload */
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Ikon Play Transparan */
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    padding-left: 5px; /* Menggeser ikon segitiga play sedikit ke tengah */
+    transition: background-color 0.3s;
+}
+
+.video-card:hover .play-icon {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.video-desc {
+    padding: 20px 15px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+.video-desc p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #111;
+    line-height: 1.4;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* ========================================= */
+/* KODE UNTUK POPUP VIDEO MEMBESAR (MODAL)   */
+/* ========================================= */
+
+.modal-box {
+    display: none; /* Awalnya disembunyikan */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Layar hitam transparan 90% */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    max-width: 1800px;
+    max-height: 1200px;
+    width: 100%;
+    position: relative;
+}
+
+.modal-content video {
+    width: 100%;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Tombol X (Tutup) */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+    z-index: 10000;
+}
+
+.close-btn:hover {
+    color: #d4a373;
+}
+
+/* ========================================= */
+/* KODE PINTEREST GRID (ANTI BLINK)          */
+/* ========================================= */
+
+.pinterest-grid {
+    column-count: 4; /* Jumlah kolom di layar PC (seperti Pinterest) */
+    column-gap: 20px; /* Jarak antar kolom */
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Pembungkus luar untuk menjaga kolom agar tidak berantakan */
+.pin-item {
+    break-inside: avoid; /* Mencegah gambar terpotong di tengah-tengah kolom */
+    margin-bottom: 20px; /* Jarak vertikal antar gambar */
+}
+
+/* Kartu di dalamnya (Ini yang kita beri animasi agar tidak nge-blink) */
+.pin-card {
+    position: relative;
+    border-radius: 16px; /* Sudut melengkung khas Pinterest */
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+    /* KODE AJAIB ANTI-BLINK: Mengunci lapisan render di browser */
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pin-card img {
+    width: 100%;
+    height: auto; /* SANGAT PENTING: Membiarkan tinggi gambar menyesuaikan aslinya */
+    display: block;
+}
+
+/* Efek terangkat elegan saat disorot */
+.pin-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Judul Proyek dengan gradasi gelap di bawah */
+.pin-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    opacity: 0; /* Disembunyikan, akan muncul saat dihover seperti Pinterest */
+    transition: opacity 0.3s ease;
+}
+
+.pin-card:hover .pin-title {
+    opacity: 1;
+}
+
+/* Pengaturan Responsif untuk Tablet dan HP */
+@media (max-width: 1024px) {
+    .pinterest-grid { column-count: 3; }
+}
+
+@media (max-width: 768px) {
+    .pinterest-grid { column-count: 2; padding: 20px; }
+}
+
+@media (max-width: 480px) {
+    .pinterest-grid { column-count: 1; }
+}
+
+
+
+
+/*index baru ilham*/
+
+/* ========================================= */
+/* KODE DESAIN HOME PAGE BARU                */
+/* ========================================= */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* 1. HERO SECTION */
+.hero-home {
+    position: relative;
+    height: 80vh; /* Tinggi banner */
+    background-image: url('images/bgutama.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Efek gelap agar teks terbaca */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* 2. KARTU EKSPLORE & BROWSE ROOM */
+.explore-home, .browse-room {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.browse-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.explore-card {
+    display: block;
+    text-decoration: none;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.explore-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-label {
+    text-align: center;
+    padding: 15px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+/* 3. DREAM HOME SLIDER (FADE EFFECT) */
+.dream-home-section {
+    position: relative;
+    padding: 100px 50px;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    
+    /* Tambahkan baris ini agar pergantian gambar menjadi halus (fade) */
+    transition: background 0.8s ease-in-out;
+    
+    background: linear-gradient(to right, rgba(255,255,255,0) 30%, rgba(255,255,255,1) 60%), 
+                url('images/dream-home-bg.jpg') left center / cover no-repeat;
+}
+
+.dream-home-content {
+    max-width: 500px;
+    text-align: left;
+    padding-right: 50px;
+}
+
+.dream-logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.dream-home-content h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 38px;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+..dream-controls {
+    display: block !important; /* Memaksa titik-titik pindah ke baris baru di bawah */
+    width: 100%;
+    margin-top: 35px; /* Jarak antara teks dan titik-titik */
+    text-align: left; /* Menyelaraskan titik-titik di sebelah kiri mengikuti teks */
+    clear: both;
+}
+}
+
+.dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.dot.active { background-color: #333; }
+
+.dream-arrow {
+    position: absolute;
+    right: 30px;
+    font-size: 40px;
+    color: #999;
+    cursor: pointer;
+}
+
+/* 4. SPLIT GALLERY */
+.split-gallery {
+    display: flex;
+    width: 100%;
+}
+
+.split-gallery img {
+    width: 50%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* 5. NEW FOOTER */
+.new-footer {
+    background-color: #9c846b; /* Warna coklat muda sesuai desain */
+    color: white;
+    padding-top: 50px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-logo { max-width: 180px; }
+
+.footer-col h4 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.footer-map {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.footer-social { display: flex; flex-direction: column; gap: 10px; }
+.footer-social a { color: white; text-decoration: none; font-size: 14px; }
+.footer-social a:hover { text-decoration: underline; }
+
+.footer-bottom {
+    background-color: #4A3B32; /* Coklat tua paling bawah */
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* UNTUK HP (Layar Kecil) */
+@media (max-width: 768px) {
+    
+    /* 1. Merapikan Banner Utama (Hero) */
+    .hero-home { 
+        height: 65vh; /* Memberi ruang lebih agar gambar background terlihat */
+    }
+    .hero-content {
+        padding: 0 20px; /* Memberi jarak aman di kiri dan kanan layar */
+    }
+    .hero-content h1 { 
+        font-size: 26px !important; /* Memaksa teks judul mengecil di HP */
+        line-height: 1.3 !important; /* Merapatkan jarak antar baris atas-bawah */
+        margin-bottom: 15px;
+    }
+    .hero-content p { 
+        font-size: 14px !important; /* Mengecilkan teks paragraf pembantu */
+        line-height: 1.5;
+    }
+
+    /* 2. Merapikan Grid Kolom (Biarkan kode ini tetap ada) */
+    .explore-grid { grid-template-columns: 1fr; }
+    .browse-grid { grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    
+    /* 3. Memperbaiki Slider Tengah (Biarkan kode ini tetap ada) */
+    .dream-home-section {
+        justify-content: center;
+        padding: 50px 20px;
+        text-align: center;
+        min-height: auto;
+    }
+    .dream-home-content { 
+        padding-right: 0; 
+        background-color: rgba(255, 255, 255, 0.85);
+        padding: 30px;
+        border-radius: 15px;
+    }
+    .dream-arrow { right: 10px; font-size: 30px; }
+    
+    /* 4. Merapikan Footer & Gambar Bawah (Biarkan kode ini tetap ada) */
+    .split-gallery { flex-direction: column; }
+    .split-gallery img { width: 100%; height: 300px; }
+    .footer-container { grid-template-columns: 1fr; text-align: center; }
+    .footer-map { margin: 0 auto 15px auto; }
+
+    /* 5. MERAPIKAN MENU NAVIGASI (HEADER) DI HP */
+    header, nav {
+        display: flex !important;
+        flex-direction: column !important; /* Memaksa logo dan menu bersusun atas-bawah */
+        align-items: center !important;
+        padding: 15px 10px 10px 10px !important;
+        height: auto !important;
+    }
+    
+    /* Posisi Logo di Tengah */
+    header img, nav img, .logo img {
+        margin: 0 auto 15px auto !important;
+        max-width: 160px !important; 
+        
+        /* KUNCI ANTI GEPENG: Memaksa tinggi & lebar menyesuaikan proporsi aslinya */
+        height: auto !important; 
+        width: auto !important; 
+        
+        display: block;
+        object-fit: contain !important; /* Menjaga rasio gambar tetap utuh */
+    }
+    
+    /* Posisi Teks Menu (Arsitek, Kontraktor, dll) */
+    header ul, nav ul, .nav-links, .menu {
+        display: flex !important;
+        flex-wrap: wrap !important; /* Otomatis turun baris jika layar kurang lebar */
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 12px 15px !important; /* Jarak aman antar kata */
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    /* Ukuran Huruf Menu di HP */
+    header ul li a, nav ul li a, .nav-links a, .menu a {
+        font-size: 12px !important; /* Diperkecil agar muat banyak */
+        letter-spacing: 0.5px !important;
+    }
+}
+
+
+/*kontruksi*/
+/* ========================================= */
+/* KODE LIGHTBOX GALERI DOKUMENTASI KONTRUKSI          */
+/* ========================================= */
+
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.92); /* Latar hitam gelap transparan */
+    overflow: hidden;
+}
+
+.lightbox-content-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.lightbox-img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    animation: zoomIn 0.3s ease; /* Efek muncul mulus */
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Tombol Tutup */
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #fff;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 100000;
+    transition: color 0.3s;
+}
+
+.lightbox-close:hover { color: #d4a373; /* Warna hover coklat */ }
+
+/* Tombol Navigasi Kiri & Kanan */
+.lightbox-prev, .lightbox-next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    transition: 0.3s ease;
+    user-select: none;
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 8px;
+}
+
+.lightbox-prev { left: 30px; }
+.lightbox-next { right: 30px; }
+
+.lightbox-prev:hover, .lightbox-next:hover {
+    background-color: rgba(0,0,0,0.8);
+    color: #d4a373;
+}
+
+/* Efek kursor telunjuk pada gambar di galeri */
+img { cursor: pointer; }
+
+/* Responsive HP untuk Lightbox */
+@media (max-width: 768px) {
+    .lightbox-prev, .lightbox-next { padding: 10px; font-size: 25px; }
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+    .lightbox-img { max-width: 95%; }
+    .lightbox-close { right: 20px; font-size: 40px; }
+}
+/* ========================================= */
+/* GALERI DOKUMENTASI SCROLL KE SAMPING      */
+/* ========================================= */

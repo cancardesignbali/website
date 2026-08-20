@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancar Design - Arsitektur, Interior & Kontraktor</title>
+    
+    <!-- Tambahkan 3 baris kode Google Fonts ini -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Link CSS dan FontAwesome Anda yang sudah ada -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="#"><img src="images/logo.png" alt="Logo Cancar Design"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="arsitek.html" class="hover-anim">Arsitek</a></li>
+                <li><a href="kontraktor.html" class="hover-anim">Kontraktor</a></li>
+                <li><a href="interior.html" class="hover-anim">Interior</a></li>
+                <li><a href="video.html" class="hover-anim">Video</a></li>
+                <li><a href="about.html" class="hover-anim">About</a></li>
+            </ul>
+        </nav>
+    </header>
+<!-- ========================================== -->
+    <!-- 1. HERO SECTION (Banner Utama)             -->
+    <!-- ========================================== -->
+    <section class="hero-home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Mewujudkan Bangunan Impian Anda</h1>
+            <p>Kami adalah mitra profesional Anda dalam perencanaan arsitektur, pelaksanaan konstruksi, dan desain interior yang fungsional serta estetis.</p>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 2. EKSPLORE CANCAR SECTION                 -->
+    <!-- ========================================== -->
+    <section class="explore-home">
+        <h2 class="section-title">Eksplore Cancar</h2>
+        <div class="explore-grid container">
+            
+            <a href="arsitek.html" class="explore-card">
+                <img src="images/arsitek/arsitek1.jpg" alt="Arsitek">
+                <div class="card-label">Arsitek</div>
+            </a>
+            
+            <a href="kontraktor.html" class="explore-card">
+                <img src="images/kontruksi/kontruksi1.jpg" alt="Konstruksi">
+                <div class="card-label">Konstruksi</div>
+            </a>
+            
+            <a href="interior.html" class="explore-card">
+                <img src="images/interior/interior1.png" alt="Interior">
+                <div class="card-label">Interior</div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 3. SLIDER FADE OTOMATIS (4 Poster)         -->
+    <!-- ========================================== -->
+    <section class="dream-home-section" id="dreamSlider">
+        <div class="dream-home-content">
+            <img src="images/logo2.png" alt="Cancar Design" class="dream-logo">
+            
+            <!-- Teks ini akan berubah otomatis -->
+            <h2 id="dreamTitle">Where Elegance Meets Functionality</h2>
+            <p id="dreamDesc">Seamlessly blending visual beauty with optimal spatial functionality. We provide smart architectural and interior solutions for modern living.</p>
+            
+            <div class="dream-controls" id="dreamDots">
+                <!-- 4 Titik untuk 4 Poster -->
+                <span class="dot active" onclick="pindahSlide(0)"></span>
+                <span class="dot" onclick="pindahSlide(1)"></span>
+                <span class="dot" onclick="pindahSlide(2)"></span>
+                <span class="dot" onclick="pindahSlide(3)"></span>
+            </div>
+        </div>
+        
+        <!-- Tombol Panah Kanan -->
+        <div class="dream-arrow" onclick="slideSelanjutnya()">
+            <i class="fas fa-caret-right"></i>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 4. BROWSE IDEA BY ROOM                     -->
+    <!-- ========================================== -->
+    <section class="browse-room">
+        <h2 class="section-title">Browse Idea by Room</h2>
+        <div class="browse-grid container">
+            
+            <div class="explore-card">
+                <img src="images/interior/interior3.jpg" alt="Bedroom">
+                <div class="card-label">bedroom</div>
+            </div>
+            
+            <div class="explore-card">
+                <img src="images/interior/bathroom/bathroom1.jpeg" alt="Bath">
+                <div class="card-label">bathroom</div>
+            </div>
+            
+            <div class="explore-card">
+                <img src="images/interior/kitchen/kitchen1.png" alt="Kitchen">
+                <div class="card-label">kitchen</div>
+            </div>
+
+            <div class="explore-card">
+                <img src="images/interior/living/living1.jpeg" alt="Living">
+                <div class="card-label">living</div>
+            </div>
+
+            <div class="explore-card">
+                <img src="images/interior/Furniture/furniture1.png" alt="furniture">
+                <div class="card-label">Furniture</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 5. SPLIT GALLERY (Dua Gambar Besar Bawah)  -->
+    <!-- ========================================== -->
+    <section class="split-gallery">
+        <section class="video-hero">
+        <video autoplay loop muted playsinline>
+            <source src="images/video/video-interior.mp4" type="video/mp4">
+        </video>
+        
+          
+            <p>Sentuhan kemewahan dan kenyamanan di setiap sudut ruang</p>
+        
+    </section>
+    </section>
+    
+
+
+
+    <!-- ========================================== -->
+    <!-- 6. FOOTER BARU ALA DESAIN INDEX            -->
+    <!-- ========================================== -->
+    <footer class="new-footer">
+        <div class="footer-container container">
+            <!-- Kolom 1: Logo -->
+            <div class="footer-col">
+                <img src="images/logo.png" alt="Cancar Design Logo" class="footer-logo">
+            </div>
+            
+            <!-- Kolom 2: Company & Peta -->
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.5770020131463!2d115.200115!3d-8.636592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23f399f9099ef%3A0x6bbf083fa61ef877!2sJl.%20Pidada%20IX%20No.6A%2C%20Ubung%2C%20Kec.%20Denpasar%20Utara%2C%20Kota%20Denpasar%2C%20Bali%2080116!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" width="80%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+            
+                <p><strong>CANCAR DESIGN</strong><br>
+                Jl. Pidada IX No. 6 A, Kel. Ubung, Kec. Denpasar Utara,<br>
+                Denpasar, Bali, Indonesia 80116</p>
+            </div>
+            
+            <!-- Kolom 3: Follow Me -->
+           <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                
+                <a href="https://www.instagram.com/cancar_design/" class="social-icon hover-anim"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.youtube.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://www.tiktok.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-tiktok"></i> TikTok</a>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cancar Design</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281138001617" class="wa-floating hover-anim" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i> Chat Admin
+    </a>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        const hiddenElements = document.querySelectorAll('.animate-on-scroll');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+
+
+<!-- ========================================== -->
+    <!-- SCRIPT SLIDER OTOMATIS HOME PAGE           -->
+    <!-- ========================================== -->
+    <script>
+        // Data 4 Poster Anda (Bisa ubah teks dan nama gambar di sini)
+        const dataSlider = [
+            {
+                gambar: 'images/layout.jpg', // Ubah dengan nama file poster ke-1
+                judul: 'Where Elegance Meets Functionality',
+                deskripsi: 'Seamlessly blending visual beauty with optimal spatial functionality. We provide smart architectural and interior solutions for modern living.'
+            },
+            {
+                gambar: 'images/layout2.jpg', // Ubah dengan nama file poster ke-2
+                judul: 'Bring Your Vision to Life',
+                deskripsi: 'From initial sketches to hyper-realistic 3D renders, we are here to transform your ideas into an architectural masterpiece.'
+            },
+            {
+                gambar: 'images/layout3.jpg', // Ubah dengan nama file poster ke-3
+                judul: 'Crafting Spaces, Elevating Lifestyles',
+                deskripsi: 'More than just a building. We meticulously design every detail of your space to elevate your comfort and everyday living experience.'
+            },
+            {
+                gambar: 'images/layout4.jpg', // Ubah dengan nama file poster ke-4
+                judul: 'Designing the Future of Your Living',
+                deskripsi: 'Limitless design innovation. We create homes that are not only breathtaking today, but remain relevant and comfortable for the future.'
+            }
+        ];
+
+        let slideSaatIni = 0;
+        const elemenSlider = document.getElementById('dreamSlider');
+        const elemenJudul = document.getElementById('dreamTitle');
+        const elemenDeskripsi = document.getElementById('dreamDesc');
+        const titikDots = document.querySelectorAll('#dreamDots .dot');
+
+        function updateTampilanSlide() {
+            // Mengganti Background Gambar (Efek putih gradasinya tetap dipertahankan)
+            elemenSlider.style.background = `linear-gradient(to right, rgba(255,255,255,0) 30%, rgba(255,255,255,1) 60%), url('${dataSlider[slideSaatIni].gambar}') left center / cover no-repeat`;
+            
+            // Mengganti Teks
+            elemenJudul.innerText = dataSlider[slideSaatIni].judul;
+            elemenDeskripsi.innerText = dataSlider[slideSaatIni].deskripsi;
+
+            // Mengganti status titik aktif
+            titikDots.forEach(titik => titik.classList.remove('active'));
+            titikDots[slideSaatIni].classList.add('active');
+        }
+
+        function slideSelanjutnya() {
+            slideSaatIni = (slideSaatIni + 1) % dataSlider.length;
+            updateTampilanSlide();
+        }
+
+        function pindahSlide(indeks) {
+            slideSaatIni = indeks;
+            updateTampilanSlide();
+        }
+
+        // Mengatur slider agar berjalan otomatis setiap 5 detik (5000 milidetik)
+        setInterval(slideSelanjutnya, 5000);
+    </script>
+</body>
+</html>

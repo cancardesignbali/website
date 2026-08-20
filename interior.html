@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desain Interior Eksklusif - Cancar Design</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" alt="Logo Cancar Design"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="arsitek.html" class="hover-anim">Arsitek</a></li>
+                <li><a href="kontraktor.html" class="hover-anim">Kontraktor</a></li>
+                <li><a href="interior.html" class="hover-anim">Interior</a></li>
+                <li><a href="video.html" class="hover-anim">Video</a></li>
+                <li><a href="about.html" class="hover-anim">About</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    
+
+    <section class="video-hero">
+        <video autoplay loop muted playsinline>
+            <source src="images/video/video-interior.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay">
+            <h1>Interior Eksklusif</h1>
+            <p>Sentuhan kemewahan dan kenyamanan di setiap sudut ruang</p>
+        </div>
+    </section>
+
+    <section class="interior-showcase">
+        <div class="container-full">
+            <h3 class="section-title">Masterpiece Interior Portfolio</h3>
+            
+            <div class="scroll-wrapper" id="interiorScroll">
+                <div class="grid-giant">
+                        <div class="giant-item" onclick="bukaModal('popup-dapur')" style="cursor: pointer;">
+                         <img src="images/interior/kitchen/kitchen2.png" alt="Interior 3">
+                            <div class="label-giant">Dapur Modern</div>
+                        </div>
+
+
+                    <div class="giant-item"><img src="images/interior/living/living3.png" alt="Interior 1"><div class="label-giant">Ruang Keluarga Outdor Mewah</div></div>
+                    
+                    <div class="giant-item"><img src="images/interior/badroom/badroom2.jpg" alt="Interior 2"><div class="label-giant">Kamar Tidur Utama</div></div>
+                    
+                    <div class="giant-item"><img src="images/interior/furniture/furniture2.png" alt="Interior 4"><div class="label-giant">Ruang Kerja Minimalis</div></div>
+                    
+                    <div class="giant-item"><img src="images/interior/furniture/furniture4.png" alt="Interior 5"><div class="label-giant">Walk-in Closet</div></div>
+
+                    <div class="giant-item"><img src="images/interior/bathroom/bathroom2.png" alt="Interior 6"><div class="label-giant">Kamar Mandi Estetik</div></div>
+                    
+                    
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>Cancar Design</h4>
+                <p>Jl. Pidada IX No. 6 A, Kel. Ubung, Kec. Denpasar Utara,<br>
+                   Denpasar, Bali, Indonesia 80116</p>
+            </div>
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                <a href="#" class="social-icon hover-anim"><i class="fab fa-tiktok"></i> TikTok</a>
+                <a href="#" class="social-icon hover-anim"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="#" class="social-icon hover-anim"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://wa.me/6281138001617" class="social-icon hover-anim"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cancar Design. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281138001617" class="wa-floating hover-anim" target="_blank">
+        <i class="fab fa-whatsapp"></i> Chat Admin
+    </a>
+<div id="lightboxModal" class="lightbox-modal">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <span class="lightbox-prev" onclick="changeLightboxImage(-1)">&#10094;</span>
+            <img class="lightbox-img" id="lightboxImage" src="">
+            <span class="lightbox-next" onclick="changeLightboxImage(1)">&#10095;</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // NAMA CLASS SUDAH DISESUAIKAN DENGAN SCREENSHOT ANDA
+            const gridItems = document.querySelectorAll('.grid-giant .giant-item');
+            const lightboxModal = document.getElementById('lightboxModal');
+            const lightboxImg = document.getElementById('lightboxImage');
+            
+            if (!lightboxModal || !lightboxImg) return;
+
+            const imageSources = [];
+            gridItems.forEach(item => {
+                const img = item.querySelector('img');
+                if (img) imageSources.push(img.src);
+            });
+
+            let currentDokIndex = 0;
+
+            gridItems.forEach((item, index) => {
+                item.style.cursor = "pointer"; 
+                item.addEventListener('click', function(e) {
+                    currentDokIndex = index;
+                    lightboxModal.style.display = "block";
+                    lightboxImg.src = imageSources[currentDokIndex];
+                });
+            });
+
+            window.changeLightboxImage = function(direction) {
+                currentDokIndex += direction;
+                if (currentDokIndex >= imageSources.length) currentDokIndex = 0; 
+                else if (currentDokIndex < 0) currentDokIndex = imageSources.length - 1; 
+                lightboxImg.src = imageSources[currentDokIndex];
+            };
+
+            window.closeLightbox = function() {
+                lightboxModal.style.display = "none";
+            };
+
+            lightboxModal.addEventListener('click', function(e) {
+                if(e.target === lightboxModal || e.target.className === 'lightbox-content-wrapper') {
+                    closeLightbox();
+                }
+            });
+        });
+    </script>
+    <script>
+        function geserKanan() {
+            const track = document.getElementById('interiorScroll');
+            track.scrollBy({ left: 1020, behavior: 'smooth' }); // Geser sesuai ukuran gambar + gap
+        }
+        function geserKiri() {
+            const track = document.getElementById('interiorScroll');
+            track.scrollBy({ left: -1020, behavior: 'smooth' });
+        }
+
+    </script>
+   
+<script>
+        // Fungsi untuk menampilkan Pop-up
+        function bukaModal(idModal) {
+            document.getElementById(idModal).style.display = "flex";
+        }
+
+        // Fungsi untuk menutup Pop-up
+        function tutupModal(idModal) {
+            document.getElementById(idModal).style.display = "none";
+        }
+    </script>
+
+<!--GALERY KITCHENSET-->
+<div id="popup-dapur" class="modal-box">
+        <div class="pinterest-modal-content">
+            <span class="close-modal-btn" onclick="tutupModal('popup-dapur')">&times;</span>
+            
+            <div class="modal-body" style="padding: 30px;">
+                <h2 style="text-align: center; margin-bottom: 20px;">Eksplorasi Dapur Modern</h2>
+                
+                <div class="pin-related-grid">
+                    <img src="images/interior/kitchen/f1.jpg" alt="Dapur 1">
+                    <img src="images/interior/kitchen/f2.jpg" alt="Dapur 2">
+                    <img src="images/interior/kitchen/f3.jpg" alt="Dapur 3">
+                    <img src="images/interior/kitchen/27.png" alt="Dapur 4">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

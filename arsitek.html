@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Arsitektur - Cancar Design</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" alt="Logo Cancar Design"></a>
+        </div>
+        <nav>
+            <ul>
+                
+                <li><a href="arsitek.html" class="hover-anim">Arsitek</a></li>
+                <li><a href="kontraktor.html" class="hover-anim">Kontraktor</a></li>
+                <li><a href="index.html#interior" class="hover-anim">Interior</a></li>
+                <li><a href="video.html" class="hover-anim">Video</a></li>
+                <li><a href="about.html" class="hover-anim">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="video-hero">
+        <video autoplay loop muted playsinline>
+            <source src="images/video-arsitek.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay">
+            <h1>Portfolio Arsitektur</h1>
+            <p>Eksplorasi karya desain rancang bangun terbaik kami</p>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+
+        <div class="pinterest-grid">
+              
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain1')">
+                    <img src="images/arsitek/arsitek1.jpg" alt="Desain 1">
+                    <div class="pin-title">Fasad Modern Tropis</div>
+                </div>
+                </div>
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain2')">
+                    <img src="images/arsitek/arsitek2.png" alt="Desain 2">
+                    <div class="pin-title">Villa Konsep Bali</div>
+                </div>
+                </div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain3')">
+                    <img src="images/arsitek/arsitek3.png" alt="Desain 3">
+                    <div class="pin-title">Komersial Minimalis</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain4')">
+                    <img src="images/arsitek/arsitek4.jpg" alt="Desain 4">
+                    <div class="pin-title">Perumahan Eksklusif</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain5')">
+                    <img src="images/arsitek/arsitek5.jpg" alt="Desain 5">
+                    <div class="pin-title">Villa A </div>
+                </div></div>
+
+                
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain6')">
+                    <img src="images/arsitek/arsitek6.jpg" alt="Desain 6">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain7')">
+                    <img src="images/arsitek/arsitek7.png" alt="Desain 7">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain8')">
+                    <img src="images/arsitek/arsitek8.jpg" alt="Desain 8">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain9')">
+                    <img src="images/arsitek/arsitek9.jpg" alt="Desain 9">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+               <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain10')">
+                    <img src="images/arsitek/arsitek10.jpg" alt="Desain 10">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                 <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain11')">
+                    <img src="images/arsitek/arsitek11.jpg" alt="Desain 11">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain12')">
+                    <img src="images/arsitek/arsitek12.jpg" alt="Desain 12">
+                    <div class="pin-title">Villa Eco Tropical</div>
+                </div></div>
+
+                 <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain13')">
+                    <img src="images/arsitek/arsitek13.jpg" alt="Desain 13">
+                    <div class="pin-title">Villa Kebun Bali</div>
+                </div></div>
+
+                <div class="pin-item">
+                <div class="pin-card" onclick="bukaGaleri('desain14')">
+                    <img src="images/arsitek/arsitek14.jpg" alt="Desain 14">
+                    <div class="pin-title">Villa Kebun ,Bali</div>
+                </div></div>
+
+
+            </div>
+
+            </div>
+
+            
+        
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- KODE POPUP DETAIL ALA PINTEREST                         -->
+    <!-- ======================================================= -->
+    <div id="galleryModal" class="modal-box">
+        <span class="close-btn" onclick="tutupGaleri()">&times;</span>
+        
+        <div class="modal-content pinterest-modal-content">
+            <!-- Bagian Atas: Gambar Utama & Detail Info -->
+            <div class="pin-modal-top">
+                <div class="pin-modal-left">
+                    <img id="mainModalImage" src="" alt="Gambar Utama Proyek">
+                </div>
+                <div class="pin-modal-right">
+                    <h2 id="modalTitle">Judul Proyek</h2>
+                    
+                    <div class="pin-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Klien / Owner</span>
+                            <span class="detail-value" id="modalOwner">Nama Owner</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Luas Bangunan</span>
+                            <span class="detail-value" id="modalLuas">0 m²</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Lokasi Proyek</span>
+                            <span class="detail-value" id="modalLokasi">Lokasi</span>
+                        </div>
+                    </div>
+
+                    <p class="pin-desc">Desain eksklusif oleh Cancar Design. Memadukan fungsi ruang yang optimal dengan estetika visual yang menawan.</p>
+                    
+                    <!-- Tombol Aksi -->
+                    <a href="https://wa.me/6281138001617" target="_blank" class="btn-pin-action">Konsultasi Desain Ini</a>
+                </div>
+            </div>
+
+            <!-- Bagian Bawah: Gambar Sejenis -->
+            <div class="pin-modal-bottom">
+                <h3>Eksplorasi Ruang Lainnya</h3>
+                <div class="pin-related-grid" id="modalRelatedGrid">
+                    <!-- Gambar-gambar sejenis akan otomatis masuk ke sini -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>Cancar Design</h4>
+                <p>Jl. Pidada IX No. 6 A, Kel. Ubung, Kec. Denpasar Utara,<br>
+                   Denpasar, Bali, Indonesia 80116</p>
+            </div>
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                <a href="https://www.instagram.com/cancar_design/" class="social-icon hover-anim"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.youtube.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://www.tiktok.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-tiktok"></i> TikTok</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cancar Design. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281138001617" class="wa-floating hover-anim" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i> Chat Admin
+    </a>
+
+    <script>
+        function geserKanan() {
+            const track = document.getElementById('sliderTrack');
+            // Menggeser tabel sejauh 400px ke kanan secara mulus
+            track.scrollBy({ left: 400, behavior: 'smooth' });
+        }
+
+        function geserKiri() {
+            const track = document.getElementById('sliderTrack');
+            // Menggeser tabel sejauh 400px ke kiri secara mulus
+            track.scrollBy({ left: -400, behavior: 'smooth' });
+        }
+
+        // ==========================================
+        // DATABASE FOTO UNTUK POPUP GALLERY
+        // ==========================================
+        // Fungsi memunculkan popup dan memuat foto
+        function bukaGaleri(idProyek) {
+            const modal = document.getElementById('galleryModal');
+            const grid = document.getElementById('modalGrid');
+            const title = document.getElementById('modalGalleryTitle');
+
+            // 1. Kosongkan foto-foto yang lama (jika sebelumnya membuka desain lain)
+            grid.innerHTML = '';
+
+            // 2. Cari data proyek yang diklik
+            const proyek = dataGaleri[idProyek];
+
+            if (proyek) {
+                // 3. Ubah judul popup
+                title.innerText = proyek.judul;
+                
+                // 4. Masukkan foto-foto baru ke dalam popup
+                proyek.gambar.forEach(function(srcGambar) {
+                    const img = document.createElement('img');
+                    img.src = srcGambar;
+                    grid.appendChild(img);
+                });
+
+                // 5. Tampilkan layar gelap popup
+                modal.style.display = 'flex';
+            }
+        }
+
+        // Fungsi menutup popup
+        function tutupGaleri() {
+            document.getElementById('galleryModal').style.display = 'none';
+        }
+    </script>
+    <script>
+        // Fungsi untuk menggeser tabel (sudah ada sebelumnya)
+        function geserKanan() {
+            const track = document.getElementById('sliderTrack');
+            track.scrollBy({ left: 400, behavior: 'smooth' });
+        }
+
+        function geserKiri() {
+            const track = document.getElementById('sliderTrack');
+            track.scrollBy({ left: -400, behavior: 'smooth' });
+        }
+
+       // ==========================================
+        // DATABASE DETAIL PROYEK ALA PINTEREST
+        // ==========================================
+        const dataGaleri = {
+            'desain1': {
+                judul: 'Fasad Modern Tropis',
+                owner: 'Bapak Hendra',
+                luas: '250 m²',
+                lokasi: 'Denpasar, Bali',
+                gambarUtama: 'images/arsitek/desain1/desain1-a.jpg',
+                gambarTerkait: [
+                    'images/arsitek/desain1/desain1-b.jpg'
+                ] 
+            },
+            'desain2': {
+                judul: 'Villa Konsep Bali',
+                owner: 'Ibu Sarah',
+                luas: '400 m²',
+                lokasi: 'Canggu, Bali',
+                gambarUtama: 'images/arsitek/desain2/desain2-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain2/desain2-b.png'
+                ]
+            },
+            'desain3': {
+                judul: 'Komersial Minimalis',
+                owner: 'PT. Maju Jaya',
+                luas: '150 m²',
+                lokasi: 'Jakarta Selatan',
+                gambarUtama: 'images/arsitek/desain3/desain3-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain3/desain3-b.png',
+                    'images/arsitek/desain3/desain3-c.png',
+                    'images/arsitek/desain3/desain3-d.png',
+                    'images/arsitek/desain3/desain3-e.png',
+                    'images/arsitek/desain3/desain3-f.png',
+                    'images/arsitek/desain3/desain3-g.png',
+                    'images/arsitek/desain3/desain3-h.png'
+                ]
+            },
+            'desain4': {
+                judul: 'Perumahan Eksklusif',
+                owner: 'Klien Perumahan',
+                luas: 'Tipe 120',
+                lokasi: 'Jimbaran, Bali',
+                gambarUtama: 'images/arsitek/desain4/desain4-a.jpg',
+                gambarTerkait: [
+                    'images/arsitek/desain4/desain4-b.jpg',
+                    'images/arsitek/desain4/desain4-c.jpg',
+                    'images/arsitek/desain4/desain4-d.jpg',
+                    'images/arsitek/desain4/desain4-e.jpg',
+                    'images/arsitek/desain4/desain4-f.jpg',
+                    'images/arsitek/desain4/desain4-g.jpg',
+                    'images/arsitek/desain4/desain4-h.jpg',
+                    'images/arsitek/desain4/desain4-i.jpg',
+                    'images/arsitek/desain4/desain4-j.jpg',
+                    'images/arsitek/desain4/desain4-k.jpg',
+                    'images/arsitek/desain4/desain4-l.jpg',
+                    'images/arsitek/desain4/desain4-m.jpg',
+                    'images/arsitek/desain4/desain4-n.jpg',
+                    'images/arsitek/desain4/desain4-o.jpg',
+                    'images/arsitek/desain4/desain4-p.jpg',
+                    'images/arsitek/desain4/desain4-q.jpg',
+                    'images/arsitek/desain4/desain4-r.jpg',
+                    'images/arsitek/desain4/desain4-s.jpg',
+                    'images/arsitek/desain4/desain4-t.jpg'
+                ]
+            },  
+            'desain5': {
+                judul: 'Villa A',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain5/desain5-a.jpg',
+                gambarTerkait: [
+                    'images/arsitek/desain5/desain5-b.jpg'
+                ]
+            },
+            'desain6': {
+                judul: 'Villa Eco Tropical',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain6/desain6-a.jpg',
+                gambarTerkait: [
+                    'images/arsitek/desain6/desain6-b.jpg',
+                    'images/arsitek/desain6/desain6-c.jpg',
+                    'images/arsitek/desain6/desain6-d.jpg'
+                ]
+            },
+            'desain7': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain7/desain7-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain7/desain7-b.png',
+                    'images/arsitek/desain7/desain7-c.png',
+                    'images/arsitek/desain7/desain7-d.png',
+                    'images/arsitek/desain7/desain7-e.png'
+                ]
+            },
+            'desain8': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain8/desain8-a.jpg',
+                gambarTerkait: [
+                    'images/arsitek/desain8/desain8-b.jpg',
+                    'images/arsitek/desain8/desain8-c.jpg',
+                    'images/arsitek/desain8/desain8-d.jpg',
+                    'images/arsitek/desain8/desain8-e.jpg',
+                    'images/arsitek/desain8/desain8-f.jpg',
+                    'images/arsitek/desain8/desain8-g.jpg',
+                    'images/arsitek/desain8/desain8-h.jpg',
+                    'images/arsitek/desain8/desain8-i.jpg',
+                    'images/arsitek/desain8/desain8-j.jpg',
+                    'images/arsitek/desain8/desain8-k.jpg',
+                    'images/arsitek/desain8/desain8-l.jpg',
+                    'images/arsitek/desain8/desain8-m.jpg',
+                    'images/arsitek/desain8/desain8-n.jpg'
+                ]
+            },
+            'desain9': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain9/desain9-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain9/desain9-b.png',
+                    'images/arsitek/desain9/desain9-c.png',
+                    'images/arsitek/desain9/desain9-d.png',
+                    'images/arsitek/desain9/desain9-e.png'
+                ]
+            },
+             'desain10': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain10/desain10-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain10/desain10-b.jpg',
+                    'images/arsitek/desain10/desain10-c.png',
+                    'images/arsitek/desain10/desain10-d.png',
+                    'images/arsitek/desain10/desain10-e.png'
+                ]
+            
+            },
+             'desain11': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain11/desain11-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain11/desain11-b.jpg',
+                    'images/arsitek/desain11/desain11-c.png',
+                    'images/arsitek/desain11/desain11-d.png',
+                    'images/arsitek/desain11/desain11-e.png'
+                ]
+            
+            },
+             'desain12': {
+                judul: 'Villa',
+                owner: 'Nama Owner',
+                luas: '0 m²',
+                lokasi: 'Lokasi Proyek',
+                gambarUtama: 'images/arsitek/desain12/desain12-a.png',
+                gambarTerkait: [
+                    'images/arsitek/desain12/desain12-b.jpg',
+                    'images/arsitek/desain12/desain12-c.png',
+                    'images/arsitek/desain12/desain12-d.png',
+                    'images/arsitek/desain12/desain12-e.png'
+                ]
+
+            },
+        };
+
+
+        // FUNGSI MEMBUKA POPUP DETAIL
+        function bukaGaleri(idProyek) {
+            const modal = document.getElementById('galleryModal');
+            const grid = document.getElementById('modalRelatedGrid');
+            const proyek = dataGaleri[idProyek];
+
+            if (proyek) {
+                // 1. Mengisi Data Teks & Gambar Utama
+                document.getElementById('mainModalImage').src = proyek.gambarUtama;
+                document.getElementById('modalTitle').innerText = proyek.judul;
+                document.getElementById('modalOwner').innerText = proyek.owner;
+                document.getElementById('modalLuas').innerText = proyek.luas;
+                document.getElementById('modalLokasi').innerText = proyek.lokasi;
+
+                // 2. Mengisi Gambar Sejenis (Related Images)
+                grid.innerHTML = ''; // Kosongkan grid sebelumnya
+                proyek.gambarTerkait.forEach(function(srcGambar) {
+                    const img = document.createElement('img');
+                    img.src = srcGambar;
+                    grid.appendChild(img);
+                });
+                
+                // 3. Tampilkan layar hitam popup
+                modal.style.display = 'flex';
+            }
+        }
+
+        // FUNGSI MENUTUP POPUP
+        function tutupGaleri() {
+            document.getElementById('galleryModal').style.display = 'none';
+        }
+
+        // FUNGSI MENUTUP POPUP
+        function tutupGaleri() {
+            document.getElementById('galleryModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

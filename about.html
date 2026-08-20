@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Cancar Design</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" alt="Logo Cancar Design"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="arsitek.html" class="hover-anim">Arsitek</a></li>
+                <li><a href="kontraktor.html" class="hover-anim">Kontraktor</a></li>
+                <li><a href="index.html#interior" class="hover-anim">Interior</a></li>
+                <li><a href="video.html" class="hover-anim">Video</a></li>
+                <li><a href="about.html" class="hover-anim">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section animate-on-scroll">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="badge">Get In Touch</span>
+                <h2>Ketahui Info Lebih Lanjut Tentang Kami!! Hubungi Sekarang.</h2>
+                <p>Punya pertanyaan atau ingin mulai proyek bersama kami? Tim Cancar Design siap membantu Anda.</p>
+                
+                <div class="social-follow">
+                    <h4>Follow Us On Social Media:</h4>
+                    <div class="social-icons-row">
+                        
+                        <a href="https://www.tiktok.com/@cancardesign" target="_blank" class="icon-circle hover-anim">
+                        <i class="fab fa-tiktok"></i></a>
+
+                        <a href="https://www.youtube.com/@cancardesign" target="_blank" class="icon-circle hover-anim">
+                        <i class="fab fa-youtube"></i></a>
+
+                        <a href="https://www.instagram.com/cancar_design/" target="_blank" class="icon-circle hover-anim">
+                        <i class="fab fa-instagram"></i></a>
+
+                        <a href="https://wa.me/6281138001617" target="_blank" class="icon-circle hover-anim">
+                        <i class="fab fa-whatsapp"></i></a>
+
+                    </div>
+                </div>
+
+                
+            </div>
+
+            <div class="contact-form-card">
+                <h3>Konsultasi Desain</h3>
+                <form action="#">
+                    <div class="input-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div class="input-group">
+                        <label>No. Whatsapp</label>
+                        <input type="text" placeholder="6281234567890">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="contoh@email.com">
+                    </div>
+                    <div class="input-group">
+                        <label>Kota</label>
+                        <input type="text" placeholder="Jakarta, Denpasar, dll.">
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cancardesign@gmail.com&su=Konsultasi%20Desain%20-%20Cancar%20Design" target="_blank" class="btn-kirim hover-anim">Kirim</a>
+                </form>
+            </div>
+        </div>
+    </section>
+<div class="full-width-map">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.5770020131463!2d115.200115!3d-8.636592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23f399f9099ef%3A0x6bbf083fa61ef877!2sJl.%20Pidada%20IX%20No.6A%2C%20Ubung%2C%20Kec.%20Denpasar%20Utara%2C%20Kota%20Denpasar%2C%20Bali%2080116!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+ </div>
+    <footer id="about">
+        <div class="footer-container animate-on-scroll">
+            <div class="footer-info">
+                <h4>Cancar Design</h4>
+                <p>Jl. Pidada IX No. 6 A, Kel. Ubung, Kec. Denpasar Utara,<br>
+                   Denpasar, Bali, Indonesia 80116</p>
+            </div>
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                
+                <a href="https://www.instagram.com/cancar_design/" class="social-icon hover-anim"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.youtube.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://www.tiktok.com/@cancardesign" class="social-icon hover-anim"><i class="fab fa-tiktok"></i> TikTok</a>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cancar Design. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/6281138001617" class="wa-floating hover-anim" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i> Chat Admin
+    </a>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+        const hiddenElements = document.querySelectorAll('.animate-on-scroll');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
